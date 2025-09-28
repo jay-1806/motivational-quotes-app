@@ -1,0 +1,19 @@
+from flask import Flask
+import random
+
+app = Flask(__name__)
+
+quotes = [
+    "Keep going!",
+    "You can do it!",
+    "Every step counts!",
+    "Believe in yourself!",
+    "Success is near!"
+]
+
+@app.route('/')
+def home():
+    return f"<h1>{random.choice(quotes)}</h1>"
+
+if __name__ == '__main__':
+    app.run(debug=True)
