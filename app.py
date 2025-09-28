@@ -4,11 +4,16 @@ import random
 app = Flask(__name__)
 
 quotes = [
-    "Keep going!",
-    "You can do it!",
-    "Every step counts!",
-    "Believe in yourself!",
-    "Success is near!"
+    # "Keep going!",
+    # "You can do it!",
+    # "Every step counts!",
+    # "Believe in yourself!",
+    # "Success is near!",
+    "Stay positive!",
+    "Make it happen!",      
+    "Dream big!",
+    "Never give up!",
+    "Stay focused!"
 ]
 
 @app.route('/')
